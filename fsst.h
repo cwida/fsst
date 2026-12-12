@@ -37,7 +37,7 @@
  * useful property: FSST ensures that strings that are equal, are also equal in their compressed form.
  * 
  * In this API, strings are considered byte-arrays (byte = unsigned char) and a batch of strings is represented as an array of 
- * unsigned char* pointers to their starts. A seperate length array (of unsigned int) denotes how many bytes each string consists of. 
+ * unsigned char* pointers to their starts. A separate length array (of unsigned int) denotes how many bytes each string consists of. 
  *
  * This representation as unsigned char* pointers tries to assume as little as possible on the memory management of the program
  * that calls this API, and is also intended to allow passing strings into this API without copying (even if you use C++ strings).
